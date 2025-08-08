@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षाबंधन की शुभकामनाएँ</title>
+    <!-- आकर्षक हिंदी फ़ॉन्ट के लिए गूगल फ़ॉन्ट्स -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background: radial-gradient(circle, #ffefba, #ffaf60);
+            font-family: 'Tiro Devanagari Hindi', serif;
+            text-align: center;
+            /* विज्ञापनों के लिए जगह बनाने के लिए ऊपर और नीचे पैडिंग */
+            padding: 80px 20px; 
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- विज्ञापन कंटेनर की स्टाइलिंग --- */
+        .ad-container {
+            position: fixed;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 248, 225, 0.8); /* हल्का बैकग्राउंड ताकि अच्छा दिखे */
+            padding: 5px 0;
+            text-align: center;
+        }
+        #header-ad {
+            top: 0;
+            border-bottom: 1px solid #ffd700;
+        }
+        #footer-ad {
+            bottom: 0;
+            border-top: 1px solid #ffd700;
+        }
+
+        .container {
+            background-color: #fff8e1;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            max-width: 550px;
+            margin: auto;
+            border: 3px solid #ffd700;
+        }
+        #greetingMessage {
+            font-size: 2.2em;
+            color: #800000;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+            animation: fadeInZoom 2s ease-in-out;
+        }
+        @keyframes fadeInZoom {
+            0% { opacity: 0; transform: scale(0.7); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        .rakhi-gif {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border: 2px solid #ffc107;
+        }
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #800000, transparent);
+            margin: 25px 0;
+        }
+        .name-input {
+            width: 85%;
+            padding: 12px;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        .name-input:focus {
+            outline: 2px solid #ff9933;
+        }
+        .generate-button {
+            background-color: #ff9933;
+            color: white;
+            padding: 12px 25px;
+            border: 1px solid #e68a00;
+            border-radius: 8px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        .generate-button:hover {
+            background-color: #e68a00;
+            transform: scale(1.05);
+        }
+        #generatedLinkContainer {
+            margin-top: 25px;
+            display: none;
+        }
+        #generatedLink {
+            width: 90%;
+            padding: 10px;
+            border: 1px dashed #c0392b;
+            background-color: #fdf5e6;
+            font-size: 1em;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================== ऊपर का विज्ञापन ================== -->
+    <div id="header-ad" class="ad-container">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : 'a897b45609fa1a84a8445102a3d66e88',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/a897b45609fa1a84a8445102a3d66e88/invoke.js"></script>
+    </div>
+    <!-- ==================================================== -->
+
+
+    <div class="container">
+        <h1 id="greetingMessage"></h1>
+        
+        <!-- यहाँ आपकी इमेज लगेगी (सुनिश्चित करें कि इमेज का नाम सही है) -->
+        <img id="rakshabandhan-gif" src="bandhan.gif" alt="Raksha Bandhan animation" class="rakhi-gif">
+
+        <hr>
+
+        <div>
+            <h3>अपना नाम लिखें और शुभकामना भेजें:</h3>
+            <input type="text" id="nameInput" class="name-input" placeholder="यहाँ अपना नाम लिखें...">
+            <br>
+            <button onclick="shareOrGenerateLink()" class="generate-button">🚀 नाम लिखकर शेयर करें</button>
+        </div>
+
+        <!-- यह सिर्फ डेस्कटॉप पर या असमर्थित ब्राउज़र के लिए दिखेगा -->
+        <div id="generatedLinkContainer">
+            <h4>लिंक कॉपी करके शेयर करें:</h4>
+            <p id="generatedLink"></p>
+        </div>
+    </div>
+
+
+    <!-- ================== नीचे का विज्ञापन ================= -->
+    <div id="footer-ad" class="ad-container">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : 'a897b45609fa1a84a8445102a3d66e88',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/a897b45609fa1a84a8445102a3d66e88/invoke.js"></script>
+    </div>
+    <!-- ==================================================== -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script>
+        function triggerFireworks() {
+            var duration = 5 * 1000;
+            var animationEnd = Date.now() + duration;
+            var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+            function randomInRange(min, max) { return Math.random() * (max - min) + min; }
+            var interval = setInterval(function() {
+                var timeLeft = animationEnd - Date.now();
+                if (timeLeft <= 0) { return clearInterval(interval); }
+                var particleCount = 50 * (timeLeft / duration);
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 } }));
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 } }));
+            }, 250);
+        }
+
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            const greetingElement = document.getElementById('greetingMessage');
+            if (senderName) {
+                greetingElement.textContent = `Happy Raksha Bandhan from ${decodeURIComponent(senderName)}`;
+                triggerFireworks();
+            } else {
+                greetingElement.textContent = `रक्षाबंधन की शुभकामनाएँ!`;
+            }
+        };
+
+        async function shareOrGenerateLink() {
+            const name = document.getElementById('nameInput').value;
+            if (!name.trim()) {
+                alert("कृपया अपना नाम लिखें!");
+                return;
+            }
+
+            const baseUrl = window.location.origin + window.location.pathname;
+            const encodedName = encodeURIComponent(name);
+            const newLink = `${baseUrl}?name=${encodedName}`;
+            
+            const shareData = {
+                title: 'रक्षाबंधन की शुभकामनाएँ',
+                text: `💖 देखो, ${name} ने आपके लिए रक्षाबंधन का यह प्यारा संदेश भेजा है! 💖`,
+                url: newLink,
+            };
+
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                } catch (err) {
+                    console.error('Share failed:', err.message);
+                }
+            } else {
+                const linkContainer = document.getElementById('generatedLinkContainer');
+                const linkElement = document.getElementById('generatedLink');
+                
+                linkElement.textContent = newLink;
+                linkContainer.style.display = 'block';
+                
+                navigator.clipboard.writeText(newLink).then(function() {
+                    alert('मोबाइल पर शेयर का ऑप्शन आएगा। डेस्कटॉप पर लिंक कॉपी हो गया है, अब आप इसे शेयर कर सकते हैं।');
+                }, function() {
+                    alert('लिंक कॉपी नहीं हो सका, कृपया इसे मैन्युअल रूप से कॉपी करें।');
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>
